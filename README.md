@@ -4,6 +4,37 @@
 
 This project provides an interactive implementation of the Fuzzy TOPSIS method for educational, research, and practical decision-making purposes.
 
+## Application PFA: AHP + TOPSIS pour réseaux IoT
+
+Une application Python/Streamlit complète a été ajoutée pour le sujet:
+**Prise de Décision Multi-Critères pour le Choix Optimal d’un Réseau Sans-fil pour les Applications de l’IoT**.
+
+Elle compare par défaut `Wi-Fi`, `ZigBee`, `LoRaWAN` et `NB-IoT` selon:
+
+* consommation d’énergie,
+* portée,
+* débit,
+* latence.
+
+La démarche suit les documents fournis:
+
+1. formulation du problème,
+2. sélection des critères et alternatives,
+3. matrice de comparaison par paire AHP,
+4. calcul des poids et du ratio de cohérence `CR`,
+5. normalisation TOPSIS,
+6. matrice pondérée,
+7. solutions idéales positive/négative,
+8. distances, coefficient de proximité et classement final,
+9. visualisation et export CSV/PDF.
+
+### Lancement
+
+```powershell
+py -m pip install -r requirements-python.txt
+py -m streamlit run streamlit_app.py
+```
+
 ---
 
 ## 🎓 Academic Validation
